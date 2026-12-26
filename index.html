@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | VitalWatch ICU</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23C8102E'/%3E%3Cpath d='M15 8h10v7h7v10h-7v7H15v-7H8V15h7z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Public+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="login">
+    <section class="login-art">
+      <div class="brand" id="brand"></div>
+      <canvas id="login-ecg" aria-hidden="true"></canvas>
+      <h1>Every bed, every beat, one screen.</h1>
+      <p>Continuous vital-sign monitoring with early warning for sepsis, cardiac and respiratory deterioration, and hypoxemia. Alerts reach the assigned nurse by dashboard and SMS.</p>
+    </section>
+    <section class="login-form">
+      <form id="login" novalidate>
+        <div>
+          <h2>Sign in</h2>
+          <p class="muted">Use your ICU staff account.</p>
+        </div>
+        <div class="err" id="err" hidden></div>
+        <div><label for="u">Username</label><input id="u" autocomplete="username" required></div>
+        <div><label for="p">Password</label><input id="p" type="password" autocomplete="current-password" required></div>
+        <button class="btn primary full" type="submit">Sign in</button>
+        <div>
+          <label>Demo accounts</label>
+          <div class="demo-accts" id="demo"></div>
+          <p class="hint">Select an account to fill in its details. Change these passwords before real use.</p>
+        </div>
+        <p class="disclaimer">VitalWatch supports clinical staff. It does not replace clinical judgment or validated medical procedures.</p>
+      </form>
+    </section>
+  </div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/seed.js"></script>
+  <script src="assets/js/engine.js"></script>
+  <script src="assets/js/simulator.js"></script>
+  <script src="assets/js/ecg.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/pages/login.js"></script>
+</body>
+</html>
